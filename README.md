@@ -2,7 +2,7 @@
 
 Track the English words and grammar patterns you keep running into while reading, and get a nudge when it is time to study them.
 
-**Live demo:** https://adembtr.github.io/englishTracker/english-trakcer.html
+**Live demo:** [adembtr.github.io/englishTracker/english-trakcer.html](https://adembtr.github.io/englishTracker/english-trakcer.html)
 
 ## How it works
 
